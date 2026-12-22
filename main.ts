@@ -1,8 +1,8 @@
 // The Cat Clearly Did Not Knock Over That Mug.
-// A calm orange cat sits perfectly upright in a sunny kitchen,
-// paw raised, eyes wide with innocence, beside a knocked-over
-// striped mug and a spreading coffee puddle. The coffee paw
-// prints leading straight to the cat tell the real story.
+// Photorealistic cinematic version: a real orange tabby sits
+// upright in a sunlit kitchen, paw raised, eyes wide with
+// innocence, beside a knocked-over blue striped mug. The coffee
+// paw prints leading straight to the cat tell the real story.
 // The picture ships as entry.png beside this program; it is
 // checked against the gate (1024x1024 PNG, at most 1 MiB)
 // and copied out.
